@@ -1,0 +1,12 @@
+# Binaries
+code
+*.o
+*.out
+exe
+
+# OS specific
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
